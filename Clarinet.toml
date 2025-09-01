@@ -9,6 +9,16 @@ requirements = []
 path = 'contracts/Rural-Mesh.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.network-quality]
+path = 'contracts/network-quality.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.BandwidthSharing]
+path = 'contracts/BandwidthSharing.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
